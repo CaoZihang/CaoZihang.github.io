@@ -8,8 +8,6 @@
                     嗨！欢迎来到曹梓航的学术博客！<br>
                     <br>
                     我的专业是Marketing，我的研究兴趣聚焦于数字智能化新技术背景下的消费者认知、决策问题和前沿的市场调研技术<br>
-                    <li style='background-color: #f2f2f2; border-top-left-radius: 6px;border-top-right-radius: 6px; display: flex; justify-content: center;list-style-position: inside;'>
-                 </li>
                     <br>
                     我期待遇见有趣的想法，尝试探索一些前沿的领域~
                 </p>
